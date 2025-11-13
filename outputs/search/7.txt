@@ -1,0 +1,1 @@
+Window displays a Checkbox labeled 'I Agree' placed with absolute (null) layout.

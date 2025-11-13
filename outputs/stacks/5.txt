@@ -1,0 +1,2 @@
+Input: 99.999
+Output: You entered: 99.999

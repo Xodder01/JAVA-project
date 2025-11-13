@@ -1,0 +1,2 @@
+QuickSorted Descending: [9, 6, 5, 5, 2, 1]
+MergeSorted Descending: [9, 6, 5, 5, 2, 1]

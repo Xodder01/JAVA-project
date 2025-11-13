@@ -1,0 +1,2 @@
+50 50 50
+Circle at (50,50) with radius 50.

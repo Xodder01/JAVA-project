@@ -1,0 +1,4 @@
+Input:
+12345
+Output:
+Sum of digits: 15

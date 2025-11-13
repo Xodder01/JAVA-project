@@ -1,0 +1,8 @@
+Input:
+red
+30
+green
+45
+
+Output:
+green 45 true

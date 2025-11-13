@@ -1,0 +1,4 @@
+Input:
+8 3
+Output:
+After swapping: a=3 b=8

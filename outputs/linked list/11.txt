@@ -1,0 +1,1 @@
+Output: A frame titled 'List Selection' appears with a multi-select list. Selecting items and clicking button shows selections.

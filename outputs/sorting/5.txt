@@ -1,0 +1,4 @@
+Input:
+150 60
+Withdrawal denied
+150.0

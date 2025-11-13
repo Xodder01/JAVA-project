@@ -1,0 +1,3 @@
+Rectangle drawn
+Rectangle resized by 2.0
+Circle drawn

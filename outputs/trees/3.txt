@@ -1,0 +1,3 @@
+Spacecraft flies in space.
+Airplane flies in the sky.
+Helicopter hovers and flies.

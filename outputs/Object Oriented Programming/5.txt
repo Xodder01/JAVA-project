@@ -1,0 +1,8 @@
+Input:
+2
+BookA
+BookB
+0
+
+Output:
+BookB

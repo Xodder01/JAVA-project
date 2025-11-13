@@ -1,0 +1,2 @@
+Input: 1200
+Output: You entered: 1200

@@ -1,0 +1,1 @@
+Window displays a Label with text 'Custom Label' placed with absolute (null) layout.

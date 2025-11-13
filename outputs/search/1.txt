@@ -1,0 +1,1 @@
+Window displays a single button labeled 'Click Me' arranged using FlowLayout.

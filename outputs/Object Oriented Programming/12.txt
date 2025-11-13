@@ -1,0 +1,8 @@
+Input:
+AI101
+NY
+10:00
+30
+
+Output:
+AI101 to NY dep:10:00+30min delayed

@@ -1,0 +1,4 @@
+Input:
+7322
+Output:
+2 hours 2 minutes 2 seconds

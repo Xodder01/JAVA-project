@@ -1,0 +1,1 @@
+Output: A frame titled 'Available Fonts' appears listing system font family names.

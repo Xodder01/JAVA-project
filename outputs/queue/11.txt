@@ -1,0 +1,2 @@
+Output:
+Example of throws keyword executed successfully

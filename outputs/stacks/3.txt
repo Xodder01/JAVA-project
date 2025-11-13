@@ -1,0 +1,2 @@
+Input: 25
+Output: You entered: 25

@@ -1,0 +1,2 @@
+Enter a sentence: small biggest mid
+Largest: biggest Smallest: small

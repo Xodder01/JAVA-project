@@ -1,0 +1,2 @@
+Enter base and insert and index: hello|xy|2
+Result: hexyllo

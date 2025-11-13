@@ -1,0 +1,8 @@
+Input:
+Toyota
+Yaris
+2020
+18.5
+
+Output:
+Toyota Yaris 2020 18.5

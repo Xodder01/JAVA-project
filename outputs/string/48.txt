@@ -1,0 +1,2 @@
+Enter a string: swiss
+First non-repeated: w

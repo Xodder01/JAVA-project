@@ -1,0 +1,4 @@
+Input:
+3456
+Output:
+Converted integer: 3456

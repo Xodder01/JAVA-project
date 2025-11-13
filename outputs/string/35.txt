@@ -1,0 +1,2 @@
+Enter a sentence: this is test even odd
+Even length words: this test even

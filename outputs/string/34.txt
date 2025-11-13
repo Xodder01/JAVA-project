@@ -1,0 +1,2 @@
+Enter a string: line1\nline2
+Print with new lines

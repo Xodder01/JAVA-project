@@ -1,0 +1,4 @@
+Input:
+5 3 9 1 6
+Output:
+Second lowest: 3

@@ -1,0 +1,1 @@
+Output: A frame titled 'Background Color' appears with cyan background.

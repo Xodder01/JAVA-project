@@ -1,0 +1,2 @@
+Enter a string and index: hello|2
+Character: l

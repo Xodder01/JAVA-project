@@ -1,0 +1,4 @@
+Input:
+0
+Output:
+Zero

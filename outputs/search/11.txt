@@ -1,0 +1,1 @@
+Window displays a Choice dropdown placed with absolute (null) layout.

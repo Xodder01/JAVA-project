@@ -1,0 +1,3 @@
+50 50 150
+
+Smiling face drawn at (50,50) with diameter 150, eyes and smile proportional.

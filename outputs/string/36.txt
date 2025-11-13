@@ -1,0 +1,2 @@
+Enter a sentence: aba bcb
+Smallest palindrome: aba Biggest: bcb

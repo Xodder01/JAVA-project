@@ -1,0 +1,3 @@
+Fetched: http://example.com
+Fetched: http://example.org
+Fetched: http://example.net

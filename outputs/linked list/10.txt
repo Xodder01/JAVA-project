@@ -1,0 +1,1 @@
+Output: A frame titled 'Bordered Buttons' appears with a push button that has a blue border.

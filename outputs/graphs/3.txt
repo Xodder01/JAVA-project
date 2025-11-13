@@ -1,0 +1,2 @@
+Input: 789
+Output: 789

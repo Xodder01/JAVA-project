@@ -1,0 +1,2 @@
+Input: 12.5
+Output: You entered: 12.5

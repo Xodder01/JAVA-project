@@ -1,0 +1,5 @@
+Input:
+10 5 20 exit
+
+Output:
+20 5

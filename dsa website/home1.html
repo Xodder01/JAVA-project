@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java Programming Home</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background-attachment: fixed;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #fff;
+            padding: 40px 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .hero-section {
+            text-align: center;
+            margin-bottom: 50px;
+            animation: fadeIn 1s ease-in;
+        }
+        
+        .hero-image {
+            width: 100%;
+            max-width: 500px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            margin-bottom: 30px;
+            transition: transform 0.3s ease;
+        }
+        
+        .hero-image:hover {
+            transform: scale(1.05);
+        }
+        
+        .content-box {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            line-height: 1.8;
+            animation: slideUp 1s ease-in;
+        }
+        
+        .content-box h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, #fff, #f093fb);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-align: center;
+        }
+        
+        .content-box p {
+            color: rgba(255, 255, 255, 0.95);
+            margin-bottom: 20px;
+            text-align: justify;
+            font-size: 1.05rem;
+        }
+        
+        .highlight {
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.3), rgba(118, 75, 162, 0.3));
+            padding: 3px 8px;
+            border-radius: 5px;
+            font-weight: 600;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        .feature-item {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        
+        .feature-item:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateY(-5px);
+        }
+        
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        @keyframes slideUp {
+            from { 
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to { 
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .content-box {
+                padding: 25px;
+            }
+            
+            .content-box h1 {
+                font-size: 2rem;
+            }
+            
+            .content-box p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="hero-section">
+            <img src="image1.jpeg" class="hero-image" alt="Java Programming">
+        </div>
+        
+        <div class="content-box">
+            <h1>Welcome to Java Programming</h1>
+            
+            <p>Java programming is one of the most <span class="highlight">influential and widely used languages</span> in the field of computer science and software engineering. Known for its simplicity, portability, and robustness, Java follows the principle of <span class="highlight">"write once, run anywhere,"</span> allowing developers to create programs that can execute on any system equipped with the Java Virtual Machine (JVM). This feature has made Java a cornerstone in cross-platform software development. Since its inception by Sun Microsystems in 1995, Java has evolved into a mature and versatile programming language used in web applications, enterprise systems, mobile applications, cloud platforms, and embedded devices.</p>
+
+            <p>At its core, Java is an <span class="highlight">object-oriented programming (OOP)</span> language that emphasizes modularity, reusability, and scalability. Through concepts such as classes, objects, inheritance, polymorphism, abstraction, and encapsulation, Java enables developers to design clean and maintainable code. These OOP principles make it easier to model real-world problems and build applications that are easier to understand and extend. Additionally, Java provides a rich and comprehensive standard library (Java API) that simplifies tasks like input/output handling, networking, multithreading, collections, and graphical user interface (GUI) design.</p>
+
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">🚀</div>
+                    <h3>Platform Independent</h3>
+                    <p>Run anywhere with JVM</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Secure & Robust</h3>
+                    <p>Built-in security features</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">⚡</div>
+                    <h3>High Performance</h3>
+                    <p>Optimized bytecode execution</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">📦</div>
+                    <h3>Rich Ecosystem</h3>
+                    <p>Extensive libraries & tools</p>
+                </div>
+            </div>
+
+            <p>One of Java's defining features is its <span class="highlight">platform independence</span>, achieved through bytecode execution by the JVM. This architecture ensures that Java programs run consistently across operating systems without modification, improving software portability and reducing compatibility issues. Java also offers automatic garbage collection, strong type checking, and built-in exception handling, which contribute to its security and reliability. Furthermore, its multithreading capabilities allow developers to execute multiple tasks simultaneously, improving the performance of complex applications such as servers, games, and simulations.</p>
+
+            <p>In addition to its technical strengths, Java has a strong ecosystem supported by powerful frameworks and tools such as <span class="highlight">Spring, Hibernate, and JavaFX</span>, which accelerate development and simplify complex tasks. Java is also the foundation of Android development, powering millions of mobile applications around the world. Its scalability makes it suitable for building both small utilities and large enterprise-grade solutions. With the rise of cloud computing and big data, Java continues to play a vital role in backend services, distributed systems, and data processing frameworks like Hadoop and Spark.</p>
+
+            <p>Learning Java not only strengthens a programmer's understanding of software design principles but also improves problem-solving and analytical thinking skills. It serves as a bridge between theoretical computer science concepts and practical application development. Java's consistent syntax, strong community support, and continuous evolution make it a reliable choice for beginners and professionals alike. In summary, Java programming is more than a language—it is an <span class="highlight">enduring ecosystem</span> that combines efficiency, security, and versatility, empowering developers to build innovative and scalable solutions across diverse technological domains.</p>
+        </div>
+    </div>
+</body>
+</html>

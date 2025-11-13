@@ -1,0 +1,7 @@
+Input:
+Sara
+40000
+2018
+
+Output:
+Sara years: 7

@@ -1,0 +1,8 @@
+Input:
+John
+Developer
+50000
+5000
+
+Output:
+John Developer 55000.0

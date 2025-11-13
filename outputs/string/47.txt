@@ -1,0 +1,2 @@
+Enter two strings: abc|cab
+Same characters

@@ -1,0 +1,7 @@
+Input:
+1
+Zoe
+75000
+
+Output:
+1 Zoe $75000.00

@@ -1,0 +1,1 @@
+Output: A frame titled 'Button Image Demo' appears with a button. Clicking the button shows an image placeholder text.

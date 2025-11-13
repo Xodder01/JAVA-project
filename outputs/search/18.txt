@@ -1,0 +1,1 @@
+Window displays a calculator UI with buttons and a TextField arranged using GridLayout.

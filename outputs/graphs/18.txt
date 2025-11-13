@@ -1,0 +1,2 @@
+Input: 99.9
+Output: 99

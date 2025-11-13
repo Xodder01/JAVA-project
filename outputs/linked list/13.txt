@@ -1,0 +1,1 @@
+Output: A frame titled 'Close with WindowAdapter' appears. Closing the window triggers a console message and exits.

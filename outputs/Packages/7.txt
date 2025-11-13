@@ -1,0 +1,1 @@
+Emp Name: John | ID: 101 | Net Pay: 53000.0

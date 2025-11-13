@@ -1,0 +1,4 @@
+Input:
+5 5 5
+Output:
+true

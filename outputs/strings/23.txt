@@ -1,0 +1,4 @@
+Input:
+49
+Output:
+Square root: 7.0

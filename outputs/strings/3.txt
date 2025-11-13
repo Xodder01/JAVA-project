@@ -1,0 +1,4 @@
+Input:
+5 6
+Output:
+Product: 30

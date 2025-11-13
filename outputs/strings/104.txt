@@ -1,0 +1,5 @@
+Input:
+Array: 1 2 3 4 5
+Key: 3
+Output:
+Found at index: 2

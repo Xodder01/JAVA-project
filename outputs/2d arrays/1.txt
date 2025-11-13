@@ -1,0 +1,6 @@
+Enter rows and cols: 2 2
+Enter elements:
+1 2 3 4
+Matrix:
+1 2 
+3 4 

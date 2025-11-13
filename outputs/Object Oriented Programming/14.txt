@@ -1,0 +1,7 @@
+Input:
+Stu1
+T1
+C1
+
+Output:
+1 1 [C1]

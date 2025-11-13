@@ -1,0 +1,6 @@
+Row 1 sum: 6
+Row 2 sum: 15
+Row 3 sum: 24
+Column 1 sum: 12
+Column 2 sum: 15
+Column 3 sum: 18

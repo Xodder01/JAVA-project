@@ -1,0 +1,4 @@
+Input:
+B
+Output:
+ASCII value: 66

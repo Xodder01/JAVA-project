@@ -1,0 +1,7 @@
+Input:
+Ana
+28
+India
+
+Output:
+Ana 28 India

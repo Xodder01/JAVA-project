@@ -1,0 +1,4 @@
+Input:
+5 10 15 20 25
+Output:
+Average: 15.0

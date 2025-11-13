@@ -1,0 +1,4 @@
+Input:
+10 25
+Output:
+25 is greater than 10

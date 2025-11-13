@@ -1,0 +1,2 @@
+Input: ID=2, Name=Alice, Age=21
+Output: Data inserted successfully using PreparedStatement!

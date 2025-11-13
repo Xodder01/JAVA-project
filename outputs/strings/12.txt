@@ -1,0 +1,4 @@
+Input:
+Java 123!
+Output:
+Letters=4 Spaces=1 Numbers=3 Others=1

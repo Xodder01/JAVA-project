@@ -1,0 +1,4 @@
+Input:
+abc12345
+Output:
+true

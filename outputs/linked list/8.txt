@@ -1,0 +1,1 @@
+Output: A frame titled 'Checkboxes and Radios' appears containing checkboxes and radio buttons.

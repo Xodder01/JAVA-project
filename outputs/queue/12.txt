@@ -1,0 +1,4 @@
+Input:
+10 0
+Output:
+Caught ArithmeticException: Division by zero

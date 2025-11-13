@@ -1,0 +1,4 @@
+Input:
+6789
+Output:
+Sum of digits: 30

@@ -1,0 +1,7 @@
+Input:
+1
+Amy
+95
+
+Output:
+1 Amy [95]

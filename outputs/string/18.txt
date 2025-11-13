@@ -1,0 +1,2 @@
+Enter s1: abcd|bcda
+Rotation

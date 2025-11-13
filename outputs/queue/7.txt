@@ -1,0 +1,4 @@
+Input:
+sky
+Output:
+Exception: No vowels in string

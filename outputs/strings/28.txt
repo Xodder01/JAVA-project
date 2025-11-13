@@ -1,0 +1,4 @@
+Input:
+12 8
+Output:
+Area of rectangle: 96

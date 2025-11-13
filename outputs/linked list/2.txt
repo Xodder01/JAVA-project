@@ -1,0 +1,1 @@
+Output: A frame titled 'TextArea and Password' appears with a multi-line text area and a password field.

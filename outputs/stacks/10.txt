@@ -1,0 +1,5 @@
+Input (file): Java is fun
+Output:
+Lines: 1
+Words: 3
+Characters: 11

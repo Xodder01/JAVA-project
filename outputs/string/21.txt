@@ -1,0 +1,2 @@
+Enter a string: abc
+Permutations count:6

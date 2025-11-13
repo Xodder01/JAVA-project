@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Java Programs</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.9), rgba(118, 75, 162, 0.9)), 
+                        url("image2.jpeg");
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .about-container {
+            max-width: 800px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            border-radius: 30px;
+            padding: 60px 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            text-align: center;
+            animation: fadeInScale 0.8s ease;
+        }
+        
+        .college-logo {
+            width: 300px;
+            max-width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+            margin-bottom: 40px;
+            transition: transform 0.3s ease;
+            border: 4px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        .college-logo:hover {
+            transform: scale(1.05) rotate(2deg);
+        }
+        
+        .info-section {
+            margin: 30px 0;
+        }
+        
+        .info-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            transition: all 0.3s ease;
+        }
+        
+        .info-card:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+        
+        h2 {
+            font-size: 2rem;
+            margin: 15px 0;
+            background: linear-gradient(135deg, #fff, #f093fb);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+        
+        .label {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+        
+        .divider {
+            width: 100px;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #f093fb, transparent);
+            margin: 30px auto;
+        }
+        
+        .student-name {
+            font-size: 2.5rem;
+            margin: 20px 0;
+            text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+        }
+        
+        .roll-number {
+            font-size: 1.8rem;
+            color: #f093fb;
+            font-weight: bold;
+        }
+        
+        .submitted-section {
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .submitted-to {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 10px;
+        }
+        
+        .teacher-name {
+            font-size: 1.8rem;
+            color: #4facfe;
+            font-weight: bold;
+        }
+        
+        @keyframes fadeInScale {
+            from {
+                opacity: 0;
+                transform: scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .about-container {
+                padding: 40px 25px;
+            }
+            
+            .college-logo {
+                width: 250px;
+            }
+            
+            h2 {
+                font-size: 1.6rem;
+            }
+            
+            .student-name {
+                font-size: 2rem;
+            }
+            
+            .roll-number {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="about-container">
+        <img src="college.jpg" class="college-logo" alt="College Logo">
+        
+        <div class="info-section">
+            <div class="info-card">
+                <div class="label">Student Name</div>
+                <h2 class="student-name">Lakhinder Singh</h2>
+            </div>
+            
+            <div class="divider"></div>
+            
+            <div class="info-card">
+                <div class="label">Course & Year</div>
+                <h2>BCA III</h2>
+            </div>
+            
+            <div class="divider"></div>
+            
+            <div class="info-card">
+                <div class="label">Roll Number</div>
+                <h2 class="roll-number">4066/23</h2>
+            </div>
+        </div>
+        
+        <div class="submitted-section">
+            <div class="submitted-to">SUBMITTED TO</div>
+            <div class="teacher-name">Mr. Chetan Gupta</div>
+        </div>
+    </div>
+</body>
+</html>

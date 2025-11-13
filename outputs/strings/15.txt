@@ -1,0 +1,2 @@
+Output:
+System time: 10:45:00 PM

@@ -1,0 +1,7 @@
+Input:
+1
+A1 1000
+deposit A1 300
+
+Output:
+A1 1300.0

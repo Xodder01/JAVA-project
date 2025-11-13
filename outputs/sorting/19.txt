@@ -1,0 +1,2 @@
+Manager salary:75000.0
+Programmer salary:52000.0

@@ -1,0 +1,6 @@
+Input (command-line args):
+arg1 arg2
+
+Output:
+arg1
+arg2

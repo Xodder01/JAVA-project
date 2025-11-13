@@ -1,0 +1,6 @@
+16000.0
+10500.0
+7200.0
+Alice report
+Bob report
+Carol report

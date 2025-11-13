@@ -1,0 +1,2 @@
+Input: HelloWorld 0 5
+Output: Hello

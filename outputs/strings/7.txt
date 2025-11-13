@@ -1,0 +1,4 @@
+Input:
+15
+Output:
+Binary: 1111

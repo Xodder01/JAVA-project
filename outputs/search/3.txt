@@ -1,0 +1,1 @@
+Window displays five buttons arranged at North, South, East, West and Center using BorderLayout.

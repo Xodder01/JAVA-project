@@ -1,0 +1,5 @@
+Input:
+Marks: 50 60 70
+Output:
+Total: 180
+Percentage: 60.0

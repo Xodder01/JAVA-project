@@ -1,0 +1,2 @@
+Input: 1 (Insert)
+Output: Row inserted successfully!

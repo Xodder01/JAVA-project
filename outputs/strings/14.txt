@@ -1,0 +1,4 @@
+Input:
+7
+Output:
+n+nn+nnn = 7 + 77 + 777 = 861

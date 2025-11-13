@@ -1,0 +1,4 @@
+Lion eats meat
+Lion sleeps in den
+Tiger eats meat
+Deer eats grass

@@ -1,0 +1,4 @@
+Input:
+12242
+Output:
+3

@@ -1,0 +1,2 @@
+Enter a string: abc
+a b c

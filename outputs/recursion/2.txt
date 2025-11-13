@@ -1,0 +1,4 @@
+Input:
+4 6 8
+Output:
+6.0

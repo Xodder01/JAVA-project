@@ -1,0 +1,6 @@
+Input:
+ACC1
+1000
+
+Output:
+ACC1 1000.0

@@ -1,0 +1,4 @@
+Input:
+emptyfile.txt
+Output:
+Exception: File is empty

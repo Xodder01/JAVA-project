@@ -1,0 +1,1 @@
+Output: A message dialog appears saying 'This is a message in a new frame'.

@@ -1,0 +1,2 @@
+Enter a string and ch: a b c|_
+a_b_c

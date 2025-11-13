@@ -1,0 +1,2 @@
+Input: 9
+Output: 9.0

@@ -1,0 +1,2 @@
+Input: 17
+Output: 15

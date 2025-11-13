@@ -1,0 +1,2 @@
+Hello World
+Applet displays "Hello World" at (50,50).

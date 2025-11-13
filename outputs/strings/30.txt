@@ -1,0 +1,4 @@
+Input:
+9
+Output:
+Area of equilateral triangle: 35.074028853269766

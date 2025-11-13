@@ -1,0 +1,2 @@
+Output:
+Exception: Database connection failed

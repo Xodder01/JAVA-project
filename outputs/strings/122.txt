@@ -1,0 +1,5 @@
+Input:
+Hello world from Java
+
+Output:
+4

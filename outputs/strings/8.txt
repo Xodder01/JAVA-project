@@ -1,0 +1,4 @@
+Input:
+1101
+Output:
+Decimal: 13

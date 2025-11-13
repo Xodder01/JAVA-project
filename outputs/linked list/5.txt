@@ -1,0 +1,1 @@
+Output: A frame titled 'Key Event Demo' appears. Typing in the text field displays the pressed key description.

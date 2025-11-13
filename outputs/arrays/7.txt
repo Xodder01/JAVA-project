@@ -1,0 +1,3 @@
+50 50 50
+
+Four concentric circles at (50,50) with increasing radius 50,100,150,200.

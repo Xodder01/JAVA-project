@@ -1,0 +1,2 @@
+Enter two strings: hello|world
+Swapped: world hello

@@ -1,0 +1,1 @@
+Output: Two frames 'Frame 1' and 'Frame 2' are created. Clicking the button in Frame 1 opens Frame 2.

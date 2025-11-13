@@ -1,0 +1,10 @@
+Input:
+Tom
+A
+2
+Math
+CS
+0
+
+Output:
+Tom [CS]

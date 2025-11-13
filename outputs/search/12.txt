@@ -1,0 +1,1 @@
+Window displays two mutually-exclusive checkboxes (CheckboxGroup) arranged using FlowLayout.

@@ -1,0 +1,7 @@
+Input:
+2
+Pen 10
+Eraser 3
+
+Output:
+Eraser low

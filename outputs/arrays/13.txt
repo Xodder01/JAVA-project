@@ -1,0 +1,4 @@
+Hello World
+20
+
+Displays "Hello World" in bold Arial, size 20 at (50,50).

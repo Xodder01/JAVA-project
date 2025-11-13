@@ -1,0 +1,4 @@
+Input:
+7.5
+Output:
+Area of circle: 176.71458676442586

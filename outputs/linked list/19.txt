@@ -1,0 +1,1 @@
+Output: A frame titled 'Numeric Only Field' appears; typing non-digits is prevented.

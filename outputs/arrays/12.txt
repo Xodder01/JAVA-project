@@ -1,0 +1,3 @@
+50 50 150 100 30 30
+
+Rectangle with rounded corners drawn at (50,50).

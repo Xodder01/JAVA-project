@@ -1,0 +1,4 @@
+Output:
+Inside nested try block
+Handled inner exception
+Handled outer exception

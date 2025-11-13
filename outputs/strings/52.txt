@@ -1,0 +1,4 @@
+Input:
+5 9 3
+Output:
+9

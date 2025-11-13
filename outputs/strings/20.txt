@@ -1,0 +1,2 @@
+Output:
+Sum of first 100 primes: 24133

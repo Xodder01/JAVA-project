@@ -1,0 +1,11 @@
+Output:
+100 Name0 C1
+101 Name1 C2
+102 Name2 C3
+103 Name3 C1
+104 Name4 C2
+105 Name5 C3
+106 Name6 C1
+107 Name7 C2
+108 Name8 C3
+109 Name9 C1

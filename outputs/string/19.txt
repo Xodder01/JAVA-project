@@ -1,0 +1,2 @@
+Enter a string and N: abcdef|3
+['ab','cd','ef']

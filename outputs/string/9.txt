@@ -1,0 +1,2 @@
+Enter first string: listen|silent
+Anagram

@@ -1,0 +1,5 @@
+Input:
+2000
+
+Output:
+true

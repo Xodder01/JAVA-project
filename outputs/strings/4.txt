@@ -1,0 +1,4 @@
+Input:
+20 6
+Output:
+Sum: 26 Multiply: 120 Subtract: 14 Divide: 3 Remainder: 2

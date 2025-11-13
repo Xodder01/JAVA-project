@@ -1,0 +1,11 @@
+Input:
+Rex
+Labrador
+Max
+Beagle
+Rexie
+Bulldog
+
+Output:
+Rexie Labrador
+Max Bulldog

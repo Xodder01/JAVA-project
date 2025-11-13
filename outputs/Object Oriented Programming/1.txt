@@ -1,0 +1,9 @@
+Input:
+Alice
+30
+Bob
+25
+
+Output:
+Alice 30
+Bob 25
